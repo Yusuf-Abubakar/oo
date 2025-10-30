@@ -1,0 +1,18 @@
+/* Ensure all project images are equal */
+.project-img {
+  height: 250px;        /* You can adjust this height (e.g., 300px) */
+  object-fit: cover;    /* Keeps image proportions, fills frame neatly */
+  width: 100%;          /* Ensures full card width */
+  border-top-left-radius: 0.375rem; /* match Bootstrap card radius */
+  border-top-right-radius: 0.375rem;
+}
+
+/* Optional: make cards equal height */
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  flex-grow: 1;
+}
